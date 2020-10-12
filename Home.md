@@ -2,9 +2,7 @@ Welcome to the 12-step-meeting-list Wiki!
 
 This plugin is supported by AA volunteers in their spare time. While we try our best to address things as soon as possible, it can take a while sometimes.
 
-For a general overview of what this plugin is and does, see the [Wordpress plugin page](https://wordpress.org/plugins/12-step-meeting-list/#description).
-
-If you have a question, please review the FAQ on the [Wordpress plugin page](https://wordpress.org/plugins/12-step-meeting-list/#description).
+For a list of Frequently Asked Questions as well as a general overview of what this plugin is and does, please see the [[Frequently Asked Questions]] page.
 
 If you are having a problem, please review the [existing issues](https://github.com/code4recovery/12-step-meeting-list/issues) to see if someone has already addressed it. If someone has not yet addressed it, you can [open a new issue](https://github.com/code4recovery/12-step-meeting-list/issues/new/choose).
 
