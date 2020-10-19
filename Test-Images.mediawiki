@@ -12,4 +12,4 @@
 
 ![test](/images/download_zip.png?raw=true)
 
-[[images/download_zip.jpg]]
+[[/images/download_zip.jpg]]
