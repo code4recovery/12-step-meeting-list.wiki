@@ -2,4 +2,6 @@
 Yours in Service,
 The Code for Recovery Team
 
-![](https://avatars2.githubusercontent.com/u/7422529?s=200&v=4)
+<div style="text-align: center">
+    <a href="images/codeforrecovery_logo_circle.png"><img src="images/codeforrecovery_logo_circle.png" alt="Code for Recovery Logo" width="256" align="center"></a>
+</div>
