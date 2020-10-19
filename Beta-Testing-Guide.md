@@ -22,7 +22,7 @@ Example steps to install `12-step-meeting-list` for testing:
 
 1. If not provided via email, download the **rc** version from the [`develop` branch](https://github.com/code4recovery/12-step-meeting-list/tree/develop) of TSML. Easiest is to select the `.zip` file. Click on "Code" and select "Download ZIP":
 
-    [[blob/master/images/download_zip.png]]
+    [[/images/download_zip.png]]
 
 1. Deactivate the `12-step-meeting-list` plugin through website admin console.
 
