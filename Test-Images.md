@@ -1,1 +1,1 @@
-![alt text](images/download_zip.png?s=256 "Select Download Zip Option")
+![Download Zip](images/download_zip.png?s=256)
