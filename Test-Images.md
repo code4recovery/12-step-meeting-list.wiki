@@ -5,3 +5,5 @@
 ![Test](images/download_zip.jpg)
 
 ![Another test](wiki/images/download_zip.png)
+
+![test](../raw/master/images/download_zip.png)
