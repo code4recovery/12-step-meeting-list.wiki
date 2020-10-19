@@ -2,4 +2,6 @@
 
 ![Download](https://github.com/code4recovery/12-step-meeting-list/blob/master/images/download_zip.png)
 
-![](images/download_zip.jpg)
+![Test](images/download_zip.jpg)
+
+![Another test](images/download_zip.png)
