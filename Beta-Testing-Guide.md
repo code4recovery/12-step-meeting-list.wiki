@@ -1,6 +1,3 @@
-Beta Testing
-============
-
 # Introduction
 
 Beta (or Release Candidate) testing is the final stage of preparing a software product prior to release as a stable version. A goal of beta is to catch any remaining bugs by using the software in real-world applications and with acutal (or copies of) data.
@@ -25,6 +22,7 @@ Example steps to install `12-step-meeting-list` for testing:
 
 1. If not provided via email, download the **rc** version from the [`develop` branch](https://github.com/code4recovery/12-step-meeting-list/tree/develop) of TSML. Easiest is to select the `.zip` file. Click on "Code" and select "Download ZIP":
 
+    [[images/download_zip.png]]
 
 1. Deactivate the `12-step-meeting-list` plugin through website admin console.
 
@@ -34,9 +32,11 @@ Example steps to install `12-step-meeting-list` for testing:
 
 1. Click **"Upload Plugin"** and follow instructions on the screen. If you get the error below, you may have to increase the allowable size of uploads for your server. [This site](https://kinsta.com/knowledgebase/the-uploaded-file-exceeds-the-upload_max_filesize-directive-in-php-ini/) is one example of instructions regarding how to do this. 
 
+    ![Upload Maximum Size Exceeded Error](images/upload_max_error.png)
+
 1. Activate the `12-step-meeting-list` plugin. You will then be returned to a page similar the image below:
 
-
+    ![Sample Plugin Page](images/sample_plugin_page.png)
     Note that two versions of the plugin are installed, but that the new one will show the proposed version and, in most cases, **rc** or **b** (for beta).
 
 1. Begin testing.
