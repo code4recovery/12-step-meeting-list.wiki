@@ -1,3 +1,6 @@
+![alt text](https://github.com/code4recovery/12-step-meeting-list/raw/master/src/common/images/icon48.png "Logo Title Text 1")
+
+
 ![Download](https://github.com/code4recovery/12-step-meeting-list/wiki/master/images/download_zip.png)
 
 ![Download](https://github.com/code4recovery/12-step-meeting-list/blob/master/images/download_zip.png)
