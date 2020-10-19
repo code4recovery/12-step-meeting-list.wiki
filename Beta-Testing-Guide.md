@@ -22,8 +22,7 @@ Example steps to install `12-step-meeting-list` for testing:
 
 1. If not provided via email, download the **rc** version from the [`develop` branch](https://github.com/code4recovery/12-step-meeting-list/tree/develop) of TSML. Easiest is to select the `.zip` file. Click on "Code" and select "Download ZIP":
 
-    [[https://github.com/code4recovery/12-step-meeting-list/blob/main/images/download_zip.jpg]]
-![Download](images/download_zip.png)
+  <a href="images/download_zip.png"><img src="images/download_zip.png" alt="Click on Download ZIP" width="246"></a>
 
 1. Deactivate the `12-step-meeting-list` plugin through website admin console.
 
@@ -33,11 +32,11 @@ Example steps to install `12-step-meeting-list` for testing:
 
 1. Click **"Upload Plugin"** and follow instructions on the screen. If you get the error below, you may have to increase the allowable size of uploads for your server. [This site](https://kinsta.com/knowledgebase/the-uploaded-file-exceeds-the-upload_max_filesize-directive-in-php-ini/) is one example of instructions regarding how to do this. 
 
-    ![Upload Maximum Size Exceeded Error](https://github.com/code4recovery/12-step-meeting-list/blob/main/images/upload_max_error.png)
+    <a href="images/upload_max_error.png"><img src="images/upload_max_error.png" alt="Error if Maximum Upload Size exceeded" width="512"></a>
 
 1. Activate the `12-step-meeting-list` plugin. You will then be returned to a page similar the image below:
 
-    ![Sample Plugin Page](https://github.com/code4recovery/12-step-meeting-list/blob/master/images/sample_plugin_page.png)
+    <a href="images/sample_plugin_page.png"><img src="images/sample_plugin_page" alt="Shows test plugin along with original" width="512"></a>
 
     Note that two versions of the plugin are installed, but that the new one will show the proposed version and, in most cases, **rc** or **b** (for beta).
 
@@ -48,5 +47,3 @@ Example steps to install `12-step-meeting-list` for testing:
 Once installed, you should be able to use existing data for your testing, or add new data as you normally would.
 
 Thank you for helping to make sure our community's software works!
-
-[[images/codeforrecovery_logo_circle.png]]
