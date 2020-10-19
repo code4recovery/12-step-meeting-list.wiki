@@ -36,7 +36,7 @@ Example steps to install `12-step-meeting-list` for testing:
 
 1. Activate the `12-step-meeting-list` plugin. You will then be returned to a page similar the image below:
 
-    <a href="images/sample_plugin_page.png"><img src="images/sample_plugin_page" alt="Shows test plugin along with original" width="512"></a>
+    <a href="images/sample_plugin_page.png"><img src="images/sample_plugin_page.png" alt="Shows test plugin along with original" width="512"></a>
 
     Note that two versions of the plugin are installed, but that the new one will show the proposed version and, in most cases, **rc** or **b** (for beta).
 
