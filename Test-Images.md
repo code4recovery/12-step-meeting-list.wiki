@@ -1,4 +1,4 @@
-![alt text](https://github.com/code4recovery/12-step-meeting-list/raw/master/images/download_zip.png "Logo Title Text 1")
+![alt text](https://github.com/code4recovery/12-step-meeting-list/wiki/images/download_zip.png "Logo Title Text 1")
 
 ![alt text](blob/master/images/download_zip.jpg "welp")
 
