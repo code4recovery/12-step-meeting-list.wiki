@@ -32,11 +32,12 @@ Example steps to install `12-step-meeting-list` for testing:
 
 1. Click **"Upload Plugin"** and follow instructions on the screen. If you get the error below, you may have to increase the allowable size of uploads for your server. [This site](https://kinsta.com/knowledgebase/the-uploaded-file-exceeds-the-upload_max_filesize-directive-in-php-ini/) is one example of instructions regarding how to do this. 
 
-    ![Upload Maximum Size Exceeded Error](images/upload_max_error.png)
+    ![Upload Maximum Size Exceeded Error](blob/master/images/upload_max_error.png)
 
 1. Activate the `12-step-meeting-list` plugin. You will then be returned to a page similar the image below:
 
     ![Sample Plugin Page](images/sample_plugin_page.png)
+
     Note that two versions of the plugin are installed, but that the new one will show the proposed version and, in most cases, **rc** or **b** (for beta).
 
 1. Begin testing.
