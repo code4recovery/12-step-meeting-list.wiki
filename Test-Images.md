@@ -4,4 +4,4 @@
 
 ![Test](images/download_zip.jpg)
 
-![Another test](images/download_zip.png)
+![Another test](./images/download_zip.png)
