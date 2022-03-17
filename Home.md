@@ -8,6 +8,6 @@ If you need help:
 1. Check the [[Frequently Asked Questions]] page; You may very well find the answer you need there.
 2. Review the [existing issues](https://github.com/code4recovery/12-step-meeting-list/issues). Someone may have already opened the same issue, and it may have already been addressed.
 3. Your issue may also be fixed in a newer release of the plugin. Make sure you are running the latest version.
-4. If none of those bear fruit, you can [open a new issue](https://github.com/code4recovery/12-step-meeting-list/issues/new/choose).
+4. If none of those bear fruit, you can [open a new discussion item](https://github.com/code4recovery/12-step-meeting-list/discussions).
 
 If you are happy with the 12 Step Meeting Guide plugin, we would appreciate a [positive review](https://wordpress.org/plugins/12-step-meeting-list/#reviews).
